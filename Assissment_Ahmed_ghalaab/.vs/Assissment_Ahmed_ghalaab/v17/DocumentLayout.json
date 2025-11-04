@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD36B6A-97A4-48EF-8CCB-634F0B84F0A2}|Assissment_Ahmed_ghalaab.csproj|c:\\users\\sd\\desktop\\assiment\\assissment_ahmed_ghalaab\\employee.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD36B6A-97A4-48EF-8CCB-634F0B84F0A2}|Assissment_Ahmed_ghalaab.csproj|solutionrelative:employee.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD36B6A-97A4-48EF-8CCB-634F0B84F0A2}|Assissment_Ahmed_ghalaab.csproj|c:\\users\\sd\\desktop\\assiment\\assissment_ahmed_ghalaab\\employee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9AD36B6A-97A4-48EF-8CCB-634F0B84F0A2}|Assissment_Ahmed_ghalaab.csproj|solutionrelative:employee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD36B6A-97A4-48EF-8CCB-634F0B84F0A2}|Assissment_Ahmed_ghalaab.csproj|c:\\users\\sd\\desktop\\assiment\\assissment_ahmed_ghalaab\\manager.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD36B6A-97A4-48EF-8CCB-634F0B84F0A2}|Assissment_Ahmed_ghalaab.csproj|solutionrelative:manager.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD36B6A-97A4-48EF-8CCB-634F0B84F0A2}|Assissment_Ahmed_ghalaab.csproj|c:\\users\\sd\\desktop\\assiment\\assissment_ahmed_ghalaab\\manager.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9AD36B6A-97A4-48EF-8CCB-634F0B84F0A2}|Assissment_Ahmed_ghalaab.csproj|solutionrelative:manager.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD36B6A-97A4-48EF-8CCB-634F0B84F0A2}|Assissment_Ahmed_ghalaab.csproj|c:\\users\\sd\\desktop\\assiment\\assissment_ahmed_ghalaab\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD36B6A-97A4-48EF-8CCB-634F0B84F0A2}|Assissment_Ahmed_ghalaab.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 229,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.xaml",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\Employee.xaml",
+              "RelativeDocumentMoniker": "Employee.xaml",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\Employee.xaml",
+              "RelativeToolTip": "Employee.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-04T08:30:21.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\Employee.xaml.cs",
+              "RelativeDocumentMoniker": "Employee.xaml.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\Employee.xaml.cs",
+              "RelativeToolTip": "Employee.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:53:07.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:08:01.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Manager.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\Manager.xaml.cs",
+              "RelativeDocumentMoniker": "Manager.xaml.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\Manager.xaml.cs",
+              "RelativeToolTip": "Manager.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAIAxwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:52:18.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Manager.xaml",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\Manager.xaml",
+              "RelativeDocumentMoniker": "Manager.xaml",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\Assiment\\Assissment_Ahmed_ghalaab\\Manager.xaml",
+              "RelativeToolTip": "Manager.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-04T07:17:43.829Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

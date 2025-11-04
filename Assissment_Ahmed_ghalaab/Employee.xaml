@@ -1,0 +1,81 @@
+﻿<Window x:Class="Assissment_Ahmed_ghalaab.Employee"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Assissment_Ahmed_ghalaab"
+        mc:Ignorable="d"
+        Title="Employee" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0" Margin="20" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Text="Phone" Grid.Row="0" Grid.Column="0" FontSize="20" Padding="10"/>
+                <TextBox x:Name="txtPhone" Grid.Row="0" Grid.Column="1" Width="150" Background="Gainsboro"/>
+                <Button x:Name="btnUpdate" Content="Update" Padding="5" Margin="10" Click="btnUpdate_Click"/>
+            </Grid>
+        </StackPanel>
+        <StackPanel Grid.Row="1" Margin="20">
+            <DataGrid x:Name="DgInformation" AutoGenerateColumns="False" Height="100" SelectionChanged="DgInformation_SelectionChanged">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Employee Name" Width="*" Binding="{Binding UserName}"/>
+                    <DataGridTextColumn Header="Employee Phone" Width="*" Binding="{Binding UserPhone}"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </StackPanel>
+        <StackPanel Grid.Row="2" Margin="20" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+            </Grid>
+            <TextBlock Text="Start Date:" Margin="10" FontSize="15"/>
+            <TextBox x:Name="txtStartDate" Width="100" Margin="5"/>
+            <TextBlock Text="LeaveType:" Margin="10" FontSize="15"/>
+            <ComboBox x:Name="CmLeavetype" Width="100" Margin="5">
+                <ComboBoxItem Content="Annual"/>
+                <ComboBoxItem Content="Sick"/>
+            </ComboBox>
+            <TextBlock Text="Requast Status:" Margin="10" FontSize="15"/>
+            <ComboBox x:Name="CmRequst" Margin="5" Width="100">
+                <ComboBoxItem Content="Pendding"/>
+            </ComboBox>
+            <Button x:Name="btnSend" Content="Send" Width="50" Margin="5" Background="CadetBlue" Click="btnSend_Click"/>
+        </StackPanel>
+        <StackPanel Grid.Row="3">
+            <DataGrid x:Name="DgShow" AutoGenerateColumns="False" Margin="20" Height="100" SelectionChanged="DgShow_SelectionChanged">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="RequestID" Width="*" Binding="{Binding RequestID}"/>
+                    <DataGridTextColumn Header="UserID" Width="*" Binding="{Binding UserID}"/>
+                    <DataGridTextColumn Header="StartDate" Width="*" Binding="{Binding StartDate}"/>
+                    <DataGridTextColumn Header="LeaveType" Width="*" Binding="{Binding LeaveType}"/>
+                    <DataGridTextColumn Header="RequestStatus" Width="*" Binding="{Binding RequestStatus}"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </StackPanel>
+    </Grid>
+</Window>
